@@ -2,6 +2,7 @@
 
 Chosen from 40 candidates (4 angles x 10) screened with oneline_score.py
 and a pairwise tournament; see candidates.md for the full bracket.
+Final line: 141 bytes; winner features checked (number/time, prop, closing emotional reversal).
 """
 
 print(
